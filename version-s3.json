@@ -1,0 +1,8 @@
+{
+  "version": "2.0.22",
+  "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
+  "size": 2241312,
+  "sha256": "15752b87e36d8fe966710f033f7995b8e230270844adb6eee0e1d93ffeb6b519",
+  "sig": "MEYCIQD5MPyYACmJ8fwHAbKpC5c6rPb7Tb/Y6FUO7c8cRijtzgIhANJtMRsf86prfBTiGS9rEQcoqlRTZjqTI5H1nTfEkxR3",
+  "notes": "แก้รอบเป็น 0 ตอนหมุนเร็ว · กันเครื่องค้างเมื่อสาย I2C โดนสัญญาณรบกวน"
+}
