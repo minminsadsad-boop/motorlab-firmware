@@ -1,8 +1,8 @@
 {
-  "version": "2.0.27",
+  "version": "2.0.28",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2242256,
-  "sha256": "4bd20521f3bf19eee26282c73afa76017427cf3a14c54ac27fb60307901efdd1",
-  "sig": "MEYCIQDWLGqQ3jLCg9B4TfDWbuivOQrtDvTPCIT+WEg86EzYGAIhAJoXhcTRC69v0KUibkf5sayp5OIb5DYO0ulmsPS6whN/",
-  "notes": "รอบนิ่งขึ้น · ไฟเข้าค่าที่ตั้งเร็ว ไม่พุ่งเกิน"
+  "size": 2242208,
+  "sha256": "44a129996b4ee9ad2f773f878b0951718dee2de7fdf23c6f431436f6e176f5d0",
+  "sig": "MEYCIQCc3jy1i0vZMHY+dqj1GSt9hsgF1bKn+V/mWrMkAEBOrgIhAK2pcI/XgcC9xK3dZ6QIRL/lTqCQepjnWK2Ky803MN/x",
+  "notes": "พัดลมเป่าเฉพาะตอนรันมอเตอร์ หยุดรันพัดลมหยุดทันที"
 }
