@@ -1,8 +1,8 @@
 {
-  "version": "2.0.37",
+  "version": "2.0.38",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2246032,
-  "sha256": "9c3680e4221fa53ec2deea1385f7a6f4770df1522e893068bd8be9756b6f36c4",
-  "sig": "MEUCIB5vujDd/k7FRCycwJE/D2F2N8qUgRiKtdUwxBlFE76UAiEApDozwTOxCM1RH8iBFwqsWCTTZSfqOy3nmqSNELdC5fM=",
-  "notes": "ทดสอบ: โค้ดเท่ากับ 2.0.35 (ย้อนจาก 2.0.36)"
+  "size": 2246528,
+  "sha256": "544f37281cda2d0f49a672e782d8fce264b931802ae3e6498e590544c43d7733",
+  "sig": "MEQCIBypxmvwoeZRJmZmIUpsNd4PLrOkBkWAeDc+gk4qrd9gAiA3uXI987juAKAHlP/Hv9GyY06Lw9Lx5yR0I5Fl2h9QJg==",
+  "notes": "แก้จอค้างเมื่อขึ้นข้อความ · กันมอเตอร์ติด · บอกเมื่อลดไฟ"
 }
