@@ -1,8 +1,8 @@
 {
-  "version": "2.0.28",
+  "version": "2.0.31",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2242208,
-  "sha256": "44a129996b4ee9ad2f773f878b0951718dee2de7fdf23c6f431436f6e176f5d0",
-  "sig": "MEYCIQCc3jy1i0vZMHY+dqj1GSt9hsgF1bKn+V/mWrMkAEBOrgIhAK2pcI/XgcC9xK3dZ6QIRL/lTqCQepjnWK2Ky803MN/x",
-  "notes": "พัดลมเป่าเฉพาะตอนรันมอเตอร์ หยุดรันพัดลมหยุดทันที"
+  "size": 2245520,
+  "sha256": "ab04cef48b03e2afd86a0a4d23e5811a5ccaa658840e6a0a48afabe6b40f828a",
+  "sig": "MEUCIAhdX9bEv66oRFiFNbCdGWRKzmGiHn1h0o8kVXDhvIY1AiEAnl9dFjjHsu+WcQE2fS2TY1rXVxAUPVC/zyFPqv12yxQ=",
+  "notes": "แก้สูตรแรงบิดล็อก (วัดกระแสล็อกจริง) หน่วย mNm"
 }
