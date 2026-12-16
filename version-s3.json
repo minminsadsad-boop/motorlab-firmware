@@ -1,8 +1,8 @@
 {
-  "version": "2.0.35",
+  "version": "2.0.36",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2246032,
-  "sha256": "052603edb9a2f3aa7f50e414ce6af64b5b3a727faf3ee02010825c3564168e76",
-  "sig": "MEYCIQDGEx+oDFkwXc7JZxhoejlsLNndekAbpmZbFJ1gzK67PQIhAIEw6fla1yn6WAGYWOUz2B8Z/k5zYorcSmLabmKm6iKJ",
-  "notes": "โชว์ค่าวัดจริงเท่านั้น: ไม่มีค่าจำลอง/ค่าประมาณ"
+  "size": 2246096,
+  "sha256": "9ebd6ee149dddb9633424e7a323b5975b2ec9dc8bcbb5441d7b2f45fce11958f",
+  "sig": "MEUCIGIU3ENHj4XHwKMshJnwIBRSgmuozN6UqPPeEzaR0ESkAiEA7ZbTVepbCZlbuO3JE54lCWis3ePz0oMJtA6wAsdHL0U=",
+  "notes": "กันมอเตอร์ติด/กระแสเกิน · บอกเมื่อลดไฟ"
 }
