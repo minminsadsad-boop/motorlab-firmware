@@ -1,8 +1,8 @@
 {
-  "version": "2.0.34",
+  "version": "2.0.35",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2245696,
-  "sha256": "7f8aa06fa6754a472d4997a9a3210c076f19fa7ed4609a19d1cb43a9d6053c09",
-  "sig": "MEUCIHqhbuh61Kd/8m+pY2IDcCTq2ZHNRipVDWYHjK1f4ynZAiEAnysjFToY8WicEs+3PKcNyx0I3SxlwztPWIQ8VqHJazM=",
-  "notes": "แรงบิดแบบไดโน (Kt x กระแส) + กระแส/วัตต์ผ่านมอเตอร์จริง"
+  "size": 2246032,
+  "sha256": "052603edb9a2f3aa7f50e414ce6af64b5b3a727faf3ee02010825c3564168e76",
+  "sig": "MEYCIQDGEx+oDFkwXc7JZxhoejlsLNndekAbpmZbFJ1gzK67PQIhAIEw6fla1yn6WAGYWOUz2B8Z/k5zYorcSmLabmKm6iKJ",
+  "notes": "โชว์ค่าวัดจริงเท่านั้น: ไม่มีค่าจำลอง/ค่าประมาณ"
 }
