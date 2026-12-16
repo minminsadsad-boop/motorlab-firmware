@@ -1,8 +1,8 @@
 {
-  "version": "2.0.31",
+  "version": "2.0.32",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2245520,
-  "sha256": "ab04cef48b03e2afd86a0a4d23e5811a5ccaa658840e6a0a48afabe6b40f828a",
-  "sig": "MEUCIAhdX9bEv66oRFiFNbCdGWRKzmGiHn1h0o8kVXDhvIY1AiEAnl9dFjjHsu+WcQE2fS2TY1rXVxAUPVC/zyFPqv12yxQ=",
-  "notes": "แก้สูตรแรงบิดล็อก (วัดกระแสล็อกจริง) หน่วย mNm"
+  "size": 2245728,
+  "sha256": "7c3b03b91e9d35a930bdb72408657fbac70b4dc9da6cdac0a9dec83e7f7f5367",
+  "sig": "MEQCICmaVUQ19GzW19IO17Mj2yVFZHgeTt6XRPR7dsG1W1ptAiBEjHq9OT1nNHJXZ24nvN+tdIYwmzr3SeFClwxEjwyD4w==",
+  "notes": "แรงบิดล็อก mNm + กระแส/วัตต์ = ค่าผ่านมอเตอร์จริง"
 }
