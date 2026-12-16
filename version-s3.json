@@ -1,8 +1,8 @@
 {
-  "version": "2.0.32",
+  "version": "2.0.33",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2245728,
-  "sha256": "7c3b03b91e9d35a930bdb72408657fbac70b4dc9da6cdac0a9dec83e7f7f5367",
-  "sig": "MEQCICmaVUQ19GzW19IO17Mj2yVFZHgeTt6XRPR7dsG1W1ptAiBEjHq9OT1nNHJXZ24nvN+tdIYwmzr3SeFClwxEjwyD4w==",
-  "notes": "แรงบิดล็อก mNm + กระแส/วัตต์ = ค่าผ่านมอเตอร์จริง"
+  "size": 2245648,
+  "sha256": "ff00c0d750f7e0c2bc87d59f9d579e55b85e067f0c1ae8371e4006b6828afb0e",
+  "sig": "MEUCIQCfyWwDVIW1v0JwE2dOO5zKcC8imdEzte4/tqfj9m0+5gIgDpjSBiQ0GYeXF38uLXrNcu60k9MOhUOVagvptsEhKN4=",
+  "notes": "แรงบิดแบบไดโน (Kt x กระแส) + กระแส/วัตต์ผ่านมอเตอร์จริง"
 }
