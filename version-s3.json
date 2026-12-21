@@ -1,8 +1,8 @@
 {
-  "version": "2.0.39",
+  "version": "2.0.43",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2246032,
-  "sha256": "c1211f1230905a4db910137625e720878c88b6432caa6a96dbff30c6f99f45b9",
-  "sig": "MEYCIQC0K9FAyo3RjJk3r/s8PSaAn9Td2IBjJxEVgVIweQ+J2gIhAP1/vCHiw9pN0s9PKFv/9wfpbHzn+vIB8z88mS0Avh57",
-  "notes": "ทดสอบ: โค้ดเท่ากับ 2.0.37 (= 2.0.35)"
+  "size": 2245920,
+  "sha256": "358570b9ad27b6363a808e75053a63fce1ebdf9de4553f8b5e4c23da99003f92",
+  "sig": "MEUCIQDOZgwEe4Zn4lYptnyIbLP7lw92dnqiF60xGcGpOT78FwIgU8+t7JOXpG1HA1CGs2NzE5ZdLmjV1V6O1/5BSqfFo1g=",
+  "notes": "ไม่ตัดไฟช่วงมอเตอร์ออกตัว 3 วิแรก + รองรับบอร์ด PRO-S v4"
 }
