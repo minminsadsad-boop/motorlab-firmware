@@ -1,8 +1,8 @@
 {
-  "version": "2.0.44",
+  "version": "2.0.46",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2245680,
-  "sha256": "e35e3673bc5fd076c0783d9c9e3f35f412fec8ce10d0e2da881eb03f2fc49b76",
-  "sig": "MEUCID/zQlrQc/4GwenLcemeuVpQjTPygEjTPPFnH0s7mpTXAiEA7iHHykC2UvW5Ika2OpnhEjBDk7I9BBVH4kEgsx8N/kM=",
-  "notes": "ทดลอง: เอาการตัดไฟเข้าตกออก + ไม่ตัดช่วงออกตัว 3 วิ"
+  "size": 2247264,
+  "sha256": "fbb978b1c7514e3f42594297e9f1b204d0f175cf666bd1117722e4c31703d1c2",
+  "sig": "MEYCIQC9ArWLYVaKnt8q8MLRCf18qkp6hVtbKXwsbwCYdpNgqQIhAPyWHJPgEbPCD4NofIvPffHcDgdj+RFYJnwbo+XAg14q",
+  "notes": "ทุกโหมดจำค่าแยกตามมอเตอร์ รวมเทสมาตรฐานและสูตรของฉัน"
 }
