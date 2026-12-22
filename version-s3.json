@@ -1,8 +1,8 @@
 {
-  "version": "2.0.51",
+  "version": "2.0.52",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2258080,
-  "sha256": "0b498712357b89a04521f03570421291f89df58713a17162d3d7ea98fa1c7c82",
-  "sig": "MEUCIQCuLEruqZCCxrZ0Gf6d0MzkMm5agVO0C9GUFlQ/eUExNwIgDq7IE0P3hOONqPVISPMMwCTzgaFITkBSQTZOSo4H40w=",
-  "notes": "จ่ายไฟเรียบขึ้น แก้กราฟเวฟหยัก"
+  "size": 2258272,
+  "sha256": "ac15084a01d231a43275389c93b5a47e8b696e5a13babc6b8fdba97a977c45b1",
+  "sig": "MEQCIEHwtpndMIFrKIUcxJBak1rsGaF8x5A4/naK6c+f+y0gAiBgXFjcnMlVnil2rTJC+PbUuLhbuxAeYThU2ncrPIc10w==",
+  "notes": "ไล่ระดับไฟเวฟให้เนียน ไม่เด้งย้อน"
 }
