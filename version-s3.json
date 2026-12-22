@@ -1,8 +1,8 @@
 {
-  "version": "2.0.52",
+  "version": "2.0.53",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2258272,
-  "sha256": "ac15084a01d231a43275389c93b5a47e8b696e5a13babc6b8fdba97a977c45b1",
-  "sig": "MEQCIEHwtpndMIFrKIUcxJBak1rsGaF8x5A4/naK6c+f+y0gAiBgXFjcnMlVnil2rTJC+PbUuLhbuxAeYThU2ncrPIc10w==",
-  "notes": "ไล่ระดับไฟเวฟให้เนียน ไม่เด้งย้อน"
+  "size": 2258704,
+  "sha256": "4b8f9de48d1e26cd3adc70baf6d9b13e4b2f7cb6fdd4fd4de5de69e7d4df54e4",
+  "sig": "MEUCIQDFbxlNc7EFcnqthKR/zOqwFwg6fBuMDzuqh5ScZrWvXwIgRs+NgnkU0O2iNukeRfq8/HXY+VY7txXo9N9T45+aE+c=",
+  "notes": "เวฟเรียบ ไม่สะดุดที่ 3V ไฟไม่ค้างเกิน"
 }
