@@ -1,8 +1,8 @@
 {
-  "version": "2.0.46",
+  "version": "2.0.47",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2247264,
-  "sha256": "fbb978b1c7514e3f42594297e9f1b204d0f175cf666bd1117722e4c31703d1c2",
-  "sig": "MEYCIQC9ArWLYVaKnt8q8MLRCf18qkp6hVtbKXwsbwCYdpNgqQIhAPyWHJPgEbPCD4NofIvPffHcDgdj+RFYJnwbo+XAg14q",
-  "notes": "ทุกโหมดจำค่าแยกตามมอเตอร์ รวมเทสมาตรฐานและสูตรของฉัน"
+  "size": 2256080,
+  "sha256": "a342425c57220114e88735827d3cd41cc45e5c5abfb10d27ac0f09e3dee17ee1",
+  "sig": "MEYCIQDAs80GTep7aqkLqcw16JzWCExFoZUekjV3n9jD1C0wSQIhAKtCmFcCFBHI18LG1iCg6ySNVHPC/7cB8hkIqJZrpYE4",
+  "notes": "เวฟคัสตอม บันทึกชื่อสูตรได้ ปุ่มเริ่มเล็กลง เพิ่มแรงบิด"
 }
