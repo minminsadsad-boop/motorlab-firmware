@@ -1,8 +1,8 @@
 {
-  "version": "2.0.49",
+  "version": "2.0.50",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2257552,
-  "sha256": "569a38a11229a1313271981cf6cc6f41edd3947c5180dfa6f913494241317cf7",
-  "sig": "MEYCIQD4OPwhGVpWb3JlmNSe9udeahsX3F8xYH/tkLD0x8jI0wIhAI4e+1vCW6xH6uUSyvIXgavj58RTFEGVqIm0R7dMwbKs",
-  "notes": "แก้ไฟจ่ายเกินค้างหลังคาลิเบรตโวลต์"
+  "size": 2257808,
+  "sha256": "28af7ec031ed84b3ca448d4e8826b67bf0747047ea896f233068cc4b891241a6",
+  "sig": "MEYCIQDzgJdJDS0F9gf+jyELjEsXXZUJSCtpDG8H3V4bEeg5LwIhAPVVw6unJ/C9YzIMEi2pA9TtYDApBvYkC/xFTlsTeCxj",
+  "notes": "เวฟปรับไฟสด ขึ้นสุดลงสุด ตั้งรอบละได้ถึง 60 วิ"
 }
