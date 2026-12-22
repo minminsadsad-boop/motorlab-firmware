@@ -1,8 +1,8 @@
 {
-  "version": "2.0.47",
+  "version": "2.0.48",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2256080,
-  "sha256": "a342425c57220114e88735827d3cd41cc45e5c5abfb10d27ac0f09e3dee17ee1",
-  "sig": "MEYCIQDAs80GTep7aqkLqcw16JzWCExFoZUekjV3n9jD1C0wSQIhAKtCmFcCFBHI18LG1iCg6ySNVHPC/7cB8hkIqJZrpYE4",
-  "notes": "เวฟคัสตอม บันทึกชื่อสูตรได้ ปุ่มเริ่มเล็กลง เพิ่มแรงบิด"
+  "size": 2257344,
+  "sha256": "d9f13998e8180e39b74bcf0ff797bea020e77432f1e7cc4efc7453c89b7a2c09",
+  "sig": "MEQCIC3pvFjtbpFF0aa2DdBJKnsZpN1qZpwQUuYZ9CPvDOSpAiBRAgIzSykmHBcgKVbEKmRgsVhr16rhO6ajf49ICWg0Sg==",
+  "notes": "เวฟคัสตอมตั้งทิศได้ เริ่มไฟต่ำ แรงบิดสดในหน้าเทส"
 }
