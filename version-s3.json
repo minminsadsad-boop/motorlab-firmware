@@ -1,8 +1,8 @@
 {
-  "version": "2.0.50",
+  "version": "2.0.51",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2257808,
-  "sha256": "28af7ec031ed84b3ca448d4e8826b67bf0747047ea896f233068cc4b891241a6",
-  "sig": "MEYCIQDzgJdJDS0F9gf+jyELjEsXXZUJSCtpDG8H3V4bEeg5LwIhAPVVw6unJ/C9YzIMEi2pA9TtYDApBvYkC/xFTlsTeCxj",
-  "notes": "เวฟปรับไฟสด ขึ้นสุดลงสุด ตั้งรอบละได้ถึง 60 วิ"
+  "size": 2258080,
+  "sha256": "0b498712357b89a04521f03570421291f89df58713a17162d3d7ea98fa1c7c82",
+  "sig": "MEUCIQCuLEruqZCCxrZ0Gf6d0MzkMm5agVO0C9GUFlQ/eUExNwIgDq7IE0P3hOONqPVISPMMwCTzgaFITkBSQTZOSo4H40w=",
+  "notes": "จ่ายไฟเรียบขึ้น แก้กราฟเวฟหยัก"
 }
