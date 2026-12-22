@@ -1,8 +1,8 @@
 {
-  "version": "2.0.48",
+  "version": "2.0.49",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2257344,
-  "sha256": "d9f13998e8180e39b74bcf0ff797bea020e77432f1e7cc4efc7453c89b7a2c09",
-  "sig": "MEQCIC3pvFjtbpFF0aa2DdBJKnsZpN1qZpwQUuYZ9CPvDOSpAiBRAgIzSykmHBcgKVbEKmRgsVhr16rhO6ajf49ICWg0Sg==",
-  "notes": "เวฟคัสตอมตั้งทิศได้ เริ่มไฟต่ำ แรงบิดสดในหน้าเทส"
+  "size": 2257552,
+  "sha256": "569a38a11229a1313271981cf6cc6f41edd3947c5180dfa6f913494241317cf7",
+  "sig": "MEYCIQD4OPwhGVpWb3JlmNSe9udeahsX3F8xYH/tkLD0x8jI0wIhAI4e+1vCW6xH6uUSyvIXgavj58RTFEGVqIm0R7dMwbKs",
+  "notes": "แก้ไฟจ่ายเกินค้างหลังคาลิเบรตโวลต์"
 }
