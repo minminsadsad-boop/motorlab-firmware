@@ -1,8 +1,8 @@
 {
-  "version": "2.0.54",
+  "version": "2.0.55",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2258976,
-  "sha256": "06f657cc1474314304404f0aaa1aaad17c3f6958db5200d71906d24db132d8fc",
-  "sig": "MEYCIQCTbnJb/Mfet3nBFCBPtAlvlUDI1J8JTe6UlN1adtwYtAIhAPPAU4JPDnEfZIKTvNdxelTpyKVic08xWOhVT3JThg9A",
-  "notes": "กราฟรอบเห็นถึง 50,000-60,000 ไม่ตันที่ 32k"
+  "size": 2258848,
+  "sha256": "1b6b1d197b9ad8a3b91a571e0edc3cca58f44316ec25b15edf18e7de6d18a42b",
+  "sig": "MEUCIQCVePcykLRFCjPClTUtbli/wfHVnAZ9qTBWUec0tRwGCQIgNDb7ze8IWWbDz0jtEj5ZebTFxn3MQtMUzWDpUK5S22w=",
+  "notes": "กราฟรอบแกน 45k ไม่ทับเส้นโวลต์"
 }
