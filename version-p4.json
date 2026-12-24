@@ -1,0 +1,8 @@
+{
+  "version": "3.5.34",
+  "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-p4.bin",
+  "size": 6608768,
+  "sha256": "950ed7dc5b73367e7a74260c574349eabb897c4822822b4ad43b80964783c142",
+  "sig": "MEUCIDvrEpeSwXfrA7o/3m01lubrlOw8p2hMqc67Mz8XV4cGAiEA+TXIRTe9oCcG0c7KyC9EF5hdaUCE7p9Rw/axrNY6Exc=",
+  "notes": "ทดสอบอัปเดตผ่านเน็ตของจอ 4.3"
+}
