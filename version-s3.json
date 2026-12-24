@@ -1,8 +1,8 @@
 {
-  "version": "2.0.56",
+  "version": "2.0.57",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2259088,
-  "sha256": "01a6c68522c6f53dcd7eebeae023b30f25e87499845e00119d150c5d32ab5795",
-  "sig": "MEYCIQCGwz1iGFJCxAkPZGtWQY/lberlRHCi2gcgmJRLDM0DiQIhAIluS+VfVWANJ5GAL5y+nf5ZIqwLMWxz+fnA1n1X6hkT",
-  "notes": "เวฟเริ่มที่ไฟต่ำจริง เทสมาตรฐานไม่สะดุด"
+  "size": 2259904,
+  "sha256": "4edd55eb3d0ca5de21540622a49b6c84c3ae1896404f85b0e55ed815bfa0b1f1",
+  "sig": "MEQCIBJImRKBIZVQGwEw44uNi7m/mD/tLTZIJ9sZ8p4haVW/AiAwq7Ogd5LJW4wq4TLe6v5e3M1m2Kvx4aNWCcwY1japcA==",
+  "notes": "แก้กราฟกระโดดหลังกลับทิศ และหยักตอนรันนาน"
 }
