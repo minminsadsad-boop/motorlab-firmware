@@ -1,8 +1,8 @@
 {
-  "version": "2.0.55",
+  "version": "2.0.56",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2258848,
-  "sha256": "1b6b1d197b9ad8a3b91a571e0edc3cca58f44316ec25b15edf18e7de6d18a42b",
-  "sig": "MEUCIQCVePcykLRFCjPClTUtbli/wfHVnAZ9qTBWUec0tRwGCQIgNDb7ze8IWWbDz0jtEj5ZebTFxn3MQtMUzWDpUK5S22w=",
-  "notes": "กราฟรอบแกน 45k ไม่ทับเส้นโวลต์"
+  "size": 2259088,
+  "sha256": "01a6c68522c6f53dcd7eebeae023b30f25e87499845e00119d150c5d32ab5795",
+  "sig": "MEYCIQCGwz1iGFJCxAkPZGtWQY/lberlRHCi2gcgmJRLDM0DiQIhAIluS+VfVWANJ5GAL5y+nf5ZIqwLMWxz+fnA1n1X6hkT",
+  "notes": "เวฟเริ่มที่ไฟต่ำจริง เทสมาตรฐานไม่สะดุด"
 }
