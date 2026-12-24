@@ -1,8 +1,8 @@
 {
-  "version": "3.5.34",
+  "version": "3.5.35",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-p4.bin",
-  "size": 6608768,
-  "sha256": "950ed7dc5b73367e7a74260c574349eabb897c4822822b4ad43b80964783c142",
-  "sig": "MEUCIDvrEpeSwXfrA7o/3m01lubrlOw8p2hMqc67Mz8XV4cGAiEA+TXIRTe9oCcG0c7KyC9EF5hdaUCE7p9Rw/axrNY6Exc=",
-  "notes": "ทดสอบอัปเดตผ่านเน็ตของจอ 4.3"
+  "size": 6614560,
+  "sha256": "04582c16eb358719c48266bc831651f21ccc758a698ce05f99f60468d88e378b",
+  "sig": "MEUCIQCNJOynOqNSSbTIlZboPVZIUPWZwCAZl07z53sZ1yM++AIgAWqIETgzWwjf0YGdyoVMMYwDszDHU24s/Je11eR4hP0=",
+  "notes": "ต่อ Wi-Fi ไวขึ้น เช็คอัปเดตไม่ต้องรีสตาร์ท"
 }
