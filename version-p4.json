@@ -1,8 +1,8 @@
 {
-  "version": "3.5.35",
+  "version": "3.5.36",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-p4.bin",
-  "size": 6614560,
-  "sha256": "04582c16eb358719c48266bc831651f21ccc758a698ce05f99f60468d88e378b",
-  "sig": "MEUCIQCNJOynOqNSSbTIlZboPVZIUPWZwCAZl07z53sZ1yM++AIgAWqIETgzWwjf0YGdyoVMMYwDszDHU24s/Je11eR4hP0=",
-  "notes": "ต่อ Wi-Fi ไวขึ้น เช็คอัปเดตไม่ต้องรีสตาร์ท"
+  "size": 6614992,
+  "sha256": "8e6b7050b01efd78b972905f15dc9a74a223dfdfafd5428a9e9d0d7989c618a9",
+  "sig": "MEYCIQDwl8g6VtEPjGLss0BJVFNl0Tn3ZoGLY82v5SisQh+aXwIhAPRiMj/q5UdDwqH5bkWvhU22cKe1owstV7a5ZhBSWWW7",
+  "notes": "ปุ่มสูตรญี่ปุ่นหาง่ายขึ้น แก้ป้ายสีเซนเซอร์"
 }
