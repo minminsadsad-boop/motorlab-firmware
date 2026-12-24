@@ -1,8 +1,8 @@
 {
-  "version": "3.5.36",
+  "version": "3.5.37",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-p4.bin",
-  "size": 6614992,
-  "sha256": "8e6b7050b01efd78b972905f15dc9a74a223dfdfafd5428a9e9d0d7989c618a9",
-  "sig": "MEYCIQDwl8g6VtEPjGLss0BJVFNl0Tn3ZoGLY82v5SisQh+aXwIhAPRiMj/q5UdDwqH5bkWvhU22cKe1owstV7a5ZhBSWWW7",
-  "notes": "ปุ่มสูตรญี่ปุ่นหาง่ายขึ้น แก้ป้ายสีเซนเซอร์"
+  "size": 6615872,
+  "sha256": "b92ab79bf9908b5ef0c09bfd3d78cb58d6e52dae7a36e1a162af1308a6dc82eb",
+  "sig": "MEYCIQDUL7qPNVjkfsS/PTtK4FMJcZx4DEoteq3tWGgHM25KKAIhALFeHNZOvtulgKMuEpFNjVdEj0J9pZ0M+a/Faz6XatM3",
+  "notes": "แก้อัปเดตไม่ได้ (หน่วยความจำรั่ว) · ปุ่มสูตรญี่ปุ่น"
 }
