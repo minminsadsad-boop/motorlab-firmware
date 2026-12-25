@@ -1,8 +1,8 @@
 {
-  "version": "3.5.38",
+  "version": "3.5.40",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-p4.bin",
-  "size": 6615872,
-  "sha256": "c87991154521dc8b25fb460f6e798a4ec991174eb59a0b57be887cffa9ece1b1",
-  "sig": "MEQCIE5fSz99zUtmlNVDn+DvuqV+ficc2wZLBT/C111+DbBrAiA8S6Zzs+WHJzYAZFkjQ86FSYObBDaoX3kQVwN+BsJu7g==",
-  "notes": "ทดสอบอัปเดตออนไลน์ก่อนส่งเครื่อง"
+  "size": 6637200,
+  "sha256": "03754bc5cd2495e658d1dd61f442877f4aaec90fa6ec248877eb20851c9d33b4",
+  "sig": "MEYCIQCLuzoO3FZxdePpjQ7iTua4cbtEJMFXNZn94fBU9BhMigIhAJMK8t5maHvfifgOXjQZBDNTog2iIBcweTTh8viXb6sA",
+  "notes": "เพิ่มภาษาอังกฤษ / English added"
 }
