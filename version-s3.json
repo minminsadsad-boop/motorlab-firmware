@@ -1,8 +1,8 @@
 {
-  "version": "2.0.57",
+  "version": "2.0.58",
   "url": "https://minminsadsad-boop.github.io/motorlab-firmware/motorlab-s3.bin",
-  "size": 2259904,
-  "sha256": "4edd55eb3d0ca5de21540622a49b6c84c3ae1896404f85b0e55ed815bfa0b1f1",
-  "sig": "MEQCIBJImRKBIZVQGwEw44uNi7m/mD/tLTZIJ9sZ8p4haVW/AiAwq7Ogd5LJW4wq4TLe6v5e3M1m2Kvx4aNWCcwY1japcA==",
-  "notes": "แก้กราฟกระโดดหลังกลับทิศ และหยักตอนรันนาน"
+  "size": 2261040,
+  "sha256": "180d49b9776b587d6057793de3bff2ca3c1036c45a498675c572794d5f17643c",
+  "sig": "MEUCIQCljKPCvJ+zjSyAmEOBf/2TnaV/k9DTDzZ8NqIlqZl+lgIgCUhHzZk+HR8PCcsjkTSnk1bvkA5/digRx15mBDdQ93M=",
+  "notes": "ค่าสูงสุดนับตอนวิ่งนิ่ง วัดแม่เหล็กแม่นขึ้น"
 }
